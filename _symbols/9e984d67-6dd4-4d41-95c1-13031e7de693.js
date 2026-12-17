@@ -1,4 +1,4 @@
-// Footer Form - Updated November 15, 2026
+// Footer Form - Updated December 17, 2026
 function noop() { }
 function assign(tar, src) {
     // @ts-ignore
